@@ -1,0 +1,58 @@
+body{
+  margin:0;
+  background:linear-gradient(135deg,#02110c,#0f3d25);
+  color:#eaffea;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.topo{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  background:#071710cc;
+  border-bottom:2px solid #b3ff00;
+}
+
+nav button{
+  margin:4px;
+  padding:8px 12px;
+  border-radius:10px;
+  border:none;
+}
+
+nav button.ativo,
+.tabs button.ativo{
+  background:#b3ff00;
+  color:#02110c;
+  font-weight:bold;
+}
+
+.container{
+  max-width:950px;
+  margin:25px auto;
+  padding:10px;
+}
+
+.card{
+  background:#0e261a;
+  padding:18px;
+  border-radius:18px;
+  margin-bottom:18px;
+}
+
+.grid{
+  display:grid;
+  gap:12px;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+}
+
+input,textarea,select{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  margin-top:8px;
+  background:#0c2c1b;
+  border:1px solid #6eff4f60;
+  color:white;
+}
